@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OECH</string>
+    <string name="wallet">Wallet</string>
+    <string name="home">Home</string>
+    <string name="track">Track</string>
+    <string name="profile">Profile</string>
+    <string name="add_payment_method">Add Payment Method</string>
+    <string name="tracking_package">Tracking Package</string>
+    <string name="delivery_successful">Delivery Successful!</string>
+</resources>
